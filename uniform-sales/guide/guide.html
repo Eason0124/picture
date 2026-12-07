@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>制服販售收款表 使用說明</title>
+<style>
+  @page { size: A4; margin: 14mm 14mm 16mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "WenQuanYi Zen Hei", "Noto Sans CJK TC", sans-serif; color: #222; font-size: 12.5pt; line-height: 1.6; margin: 0; }
+  h1 { font-size: 24pt; margin: 0 0 4px; }
+  h2 { font-size: 17pt; margin: 18px 0 8px; padding: 6px 12px; border-radius: 6px; background: #eef3ea; border-left: 8px solid #6aa84f; }
+  h2.y { background: #fdf6e0; border-left-color: #f1c232; }
+  h2.b { background: #e8f0fb; border-left-color: #4a86e8; }
+  h3 { font-size: 13.5pt; margin: 14px 0 6px; }
+  .page { page-break-after: always; }
+  .page:last-child { page-break-after: auto; }
+  .sub { color: #666; font-size: 11pt; margin-bottom: 10px; }
+  .steps { counter-reset: s; list-style: none; padding: 0; margin: 8px 0; }
+  .steps > li { counter-increment: s; position: relative; padding: 8px 10px 8px 52px; margin: 6px 0; border: 1px solid #ddd; border-radius: 8px; background: #fff; }
+  .steps > li::before { content: counter(s); position: absolute; left: 10px; top: 8px; width: 30px; height: 30px; border-radius: 50%; background: #6aa84f; color: #fff; font-weight: bold; text-align: center; line-height: 30px; font-size: 14pt; }
+  .steps.y > li::before { background: #e0a800; }
+  .steps.b > li::before { background: #4a86e8; }
+  .big { font-size: 15pt; font-weight: bold; }
+  img.shot { width: 100%; border: 1px solid #bbb; border-radius: 4px; margin: 6px 0 2px; }
+  .cap { font-size: 10pt; color: #777; text-align: center; margin-bottom: 8px; }
+  .legend { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 8px 0; }
+  .legend div { padding: 7px 10px; border-radius: 6px; border: 1px solid #ccc; font-size: 11.5pt; }
+  .g { background: #d9ead3; } .r { background: #f4cccc; } .o { background: #fce5cd; } .gr { background: #efefef; }
+  .warn { background: #fff4e5; border: 1px solid #f0b46b; border-radius: 8px; padding: 8px 12px; margin: 10px 0; font-size: 11.5pt; }
+  .tip { background: #eef5ff; border: 1px solid #9fc0ef; border-radius: 8px; padding: 8px 12px; margin: 10px 0; font-size: 11.5pt; }
+  .flow { display: flex; align-items: center; gap: 6px; margin: 10px 0; }
+  .flow .box { flex: 1; border: 2px solid #6aa84f; border-radius: 8px; padding: 8px; text-align: center; font-size: 11.5pt; background: #f6fbf3; }
+  .flow .box b { display: block; font-size: 12.5pt; }
+  .flow .box.money { border-color: #e0a800; background: #fffbea; }
+  .flow .arr { font-size: 18pt; color: #888; }
+  table.faq { width: 100%; border-collapse: collapse; font-size: 11.5pt; }
+  table.faq td { border: 1px solid #ddd; padding: 7px 9px; vertical-align: top; }
+  table.faq td:first-child { width: 36%; font-weight: bold; background: #fafafa; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .card { border: 1px solid #ddd; border-radius: 8px; padding: 8px 12px; }
+  .card h3 { margin-top: 2px; }
+  kbd { border: 1px solid #aaa; border-bottom-width: 2px; border-radius: 4px; padding: 0 5px; font-family: inherit; background: #f7f7f7; }
+  .tag { display: inline-block; padding: 0 8px; border-radius: 10px; font-size: 10.5pt; color: #fff; background: #6aa84f; vertical-align: middle; }
+  .tag.y { background: #e0a800; } .tag.b { background: #4a86e8; }
+</style>
+</head>
+<body>
+
+<!-- ============ 第 1 頁：志工版（可單獨列印貼在收錢桌） ============ -->
+<section class="page">
+  <div class="sub">志工版　可以單獨印這一頁，貼在收錢桌上</div>
+  <h1>制服販售：志工收錢 4 步驟</h1>
+  <div class="sub">用手機打開試算表 → 點下方綠色分頁「<b>收款</b>」</div>
+
+  <ol class="steps">
+    <li><span class="big">問家長：「幾年幾班？幾號？小朋友叫什麼名字？」</span><br>在「收款」頁找到那一列（已經照班級、座號排好）。</li>
+    <li><span class="big">照「要收」欄的金額收錢</span><br>不用自己算，畫面上的金額就是要收的錢。袋子上的標籤也有寫。</li>
+    <li><span class="big">「收款狀態」選「已收」，「收款人」填自己的名字</span><br>整列會變成<b style="background:#d9ead3">綠色</b>，代表收好了。</li>
+    <li><span class="big">金額不對或家長有疑問 → 選「有問題」</span><br>在「實收」填<b>實際收到的錢</b>，「備註」寫原因（例如「只帶 500，下週補 10 元」）。整列會變成<b style="background:#f4cccc">紅色</b>。</li>
+  </ol>
+
+  <img class="shot" src="s_collect.png">
+  <div class="cap">「收款」頁長這樣（示範資料）</div>
+
+  <div class="legend">
+    <div class="g">🟩 綠色：已收，完成</div>
+    <div class="r">🟥 紅色：有問題，收攤後負責人處理</div>
+    <div class="o">🟧 橘色：家長同一尺寸勾了好幾格，<b>先問清楚件數</b>再收錢</div>
+    <div class="gr">⬜ 灰色：作廢或換貨申請，<b>不用收錢</b></div>
+  </div>
+
+  <div class="warn">⚠️ <b>不要按「排序」</b>，排序後勾選會對錯人。要找人，用試算表的搜尋功能（放大鏡圖示）找名字就好。<br>
+  ⚠️ 選錯了：把「收款狀態」改回空白就可以重來。</div>
+</section>
+
+<!-- ============ 第 2 頁：負責人－第一次設定 ============ -->
+<section class="page">
+  <div class="sub">負責人版</div>
+  <h1>負責人使用說明</h1>
+  <div class="sub">第一次設定約 10 分鐘，之後每個月只要改「預購截止時間」</div>
+
+  <h2 class="b">一、第一次設定 <span class="tag b">只做一次</span></h2>
+  <ol class="steps b">
+    <li><b>上傳範本</b>：把「制服販售收款表.xlsx」上傳到 Google 雲端硬碟 → 點兩下打開 → 上方選單「檔案」→「<b>儲存為 Google 試算表</b>」。之後都用轉好的這份。</li>
+    <li><b>連結表單</b>：打開「運動服及校服預購單」的編輯畫面 → 上方「<b>回覆</b>」分頁 → 「<b>連結至試算表</b>」→「<b>選取現有試算表</b>」→ 選第 1 步轉好的那份。<br>
+      <span style="font-size:11pt;color:#555">表單之前已經連結過別的試算表的話，改點「回覆」分頁右邊的「⋮」→「選取回覆目的地」。連結後試算表會多一張「表單回應 1」，以前的回應也會一起帶進來。</span></li>
+    <li><b>檢查</b>：打開「收款」頁，應該已經出現名單，而且照班級排好了。<br>
+      <span style="font-size:11pt;color:#555">如果是空白的，請看下一頁的「常見問題」第 1 題。</span></li>
+    <li><b>填截止時間</b>：打開灰色的「設定」頁，在黃色格子「預購截止時間」填上表單的截止時間，例如 <kbd>2026/11/27 12:00</kbd>。<br>
+      <span style="font-size:11pt;color:#555">截止前的訂單會照班級排序；截止後才填的接在最下面，當天就算有人補填，也不會把已經勾好的列擠亂。</span></li>
+    <li><b>分享給志工</b>：右上角「共用」→ 輸入志工的 Gmail → 權限選「<b>編輯者</b>」。<br>
+      <span style="font-size:11pt;color:#555">⚠️ 試算表裡有家長電話，建議只加志工本人的帳號，不要用「知道連結的任何人都能編輯」。</span></li>
+  </ol>
+  <div class="tip">💡 Google 的按鈕名稱偶爾會改版，畫面上的字可能跟這裡寫的不完全一樣，意思相近就對了。</div>
+
+</section>
+
+<section class="page">
+  <h2>二、販售前一天：印標籤、裝袋</h2>
+  <ol class="steps">
+    <li>打開綠色分頁「<b>裝袋標籤</b>」→「檔案」→「列印」，紙張選 <b>A4</b>。一頁 18 張，照班級、座號排好。作廢和換貨申請的訂單不會印出來。</li>
+    <li>沿著 ✂ 虛線剪下標籤，照「購買內容」把衣服裝袋，標籤貼在袋子上。標籤上有「⚠請確認」的，先別封袋，等家長確認件數。</li>
+  </ol>
+  <img class="shot" src="s_labels.png" style="width:80%;display:block;margin:6px auto 2px">
+  <div class="cap">裝袋標籤：#序號＝「收款」頁的「序」，方便收錢的人對照</div>
+  <div class="tip">💡 如果印出很多空白頁：先用滑鼠選取有標籤的範圍，列印時選「所選儲存格」。</div>
+
+  <h2>三、販售當天：分工方式</h2>
+  <div class="flow">
+    <div class="box">家長報<br>班級、姓名</div>
+    <div class="arr">→</div>
+    <div class="box"><b>發貨組（人多）</b>找出裝好的袋子</div>
+    <div class="arr">→</div>
+    <div class="box money"><b>收錢組（1～2 人）</b>看袋上金額收錢<br>手機選「已收」</div>
+    <div class="arr">→</div>
+    <div class="box">交袋</div>
+  </div>
+  <div class="two">
+    <div class="card"><h3>✅ 這樣做</h3>
+      ・<b>只開一個錢箱</b>，固定 1～2 人收錢<br>
+      ・其他志工都去發貨<br>
+      ・人多擁擠時，<b>加派發貨的人</b></div>
+    <div class="card"><h3>❌ 不要這樣做</h3>
+      ・依年級開好幾個收錢攤<br>
+      ・每個人都可以收錢<br>
+      <span style="font-size:11pt;color:#555">錢箱越多、經手的人越多，越容易對不上帳</span></div>
+  </div>
+
+</section>
+
+<section class="page">
+  <h2>四、現場購買、換貨</h2>
+  <div>記在綠色分頁「<b>現場與換貨</b>」，一件一列：</div>
+  <img class="shot" src="s_onsite.png">
+  <div class="cap">範例：現場買一件長T；測試十二號把長褲155換成長T135，補差價 10 元</div>
+  <ul style="margin:4px 0 0 0;padding-left:20px">
+    <li><b>換貨記兩列</b>：退回的那件，數量填 <kbd>-1</kbd>；換出的那件，數量填 <kbd>1</kbd>。</li>
+    <li>「<b>實收</b>」只填實際收到的錢（補差價），沒收錢就空著；要退錢給家長就填負數。</li>
+  </ul>
+
+  <h2 class="y">五、收攤對帳</h2>
+  <ol class="steps y">
+    <li><b>開賣前</b>：在黃色分頁「對帳」填<b>零用金</b>（錢箱裡找零用的錢）。</li>
+    <li><b>換班時</b>：在下方「志工交接」填名字，會算出這個人經手多少錢，兩個人一起點錢核對。</li>
+    <li><b>收攤</b>：點完現金，填「<b>實際點鈔金額</b>」，看「<b>結果</b>」欄：顯示 <b>✅ 帳平</b> 就完成了；顯示 ⚠️ 現金少（或多）多少錢，就去查紅色的列和「現場與換貨」。</li>
+  </ol>
+  <img class="shot" src="s_recon.png" style="width:70%;display:block;margin:6px auto 2px">
+  <div class="cap">「對帳」頁：零用金 + 收款 ＝ 錢箱應有現金，和實際點鈔比對</div>
+</section>
+
+<!-- ============ 第 4 頁：常見問題 ============ -->
+<section class="page">
+  <h2 class="b">六、常見問題</h2>
+  <table class="faq">
+    <tr><td>1. 連結表單後，「收款」頁是空白的</td>
+      <td>打開灰色的「表單回應」頁，看 A1 格的公式裡寫的是 <kbd>'表單回應 1'</kbd>。底下分頁實際新增的名字如果不一樣（例如「表單回應 2」），把公式裡的名字改成一樣就好。還是不行就截圖給幫你設定的人。</td></tr>
+    <tr><td>2. 家長同一位小朋友填了兩次</td>
+      <td>不用處理，系統<b>以最後一筆為準</b>，前面那筆會變灰色、標「作廢」，要收 $0。</td></tr>
+    <tr><td>3. 家長在表單選了「更換尺寸」</td>
+      <td>那一列會是灰色的「換貨申請」，不會自動算錢。家長來的時候照第四節記在「現場與換貨」。</td></tr>
+    <tr><td>4. 橘色的「重複勾選請確認」</td>
+      <td>家長在同一尺寸勾了好幾格（例如 1件 和 2件）。系統先算最大件數，請跟家長確認後再收錢；件數不同的話，選「有問題」並填實收。</td></tr>
+    <tr><td>5. 截止後還有人填表單</td>
+      <td>會自動接在「收款」頁最下面，不會打亂前面已經勾好的列。</td></tr>
+    <tr><td>6. 下個月要再賣一次</td>
+      <td>到「設定」頁改「預購截止時間」就好。上個月的回應最好先在「表單回應 1」刪掉，或另外複製一份新的試算表重新連結表單，名單才不會混在一起。</td></tr>
+    <tr><td>7. 衣服漲價了</td>
+      <td>到「設定」頁改黃色的「單價」，所有金額會自動重算。</td></tr>
+    <tr><td>8. 要知道各班訂了多少、跟廠商叫多少貨</td>
+      <td>看「<b>各班統計</b>」（各班件數、應收、已收、未付款人數）和「<b>尺寸統計</b>」（各品項各尺寸件數）。</td></tr>
+    <tr><td>9. 哪些地方不能動</td>
+      <td>灰色分頁（明細、表單回應、設定）是自動計算的，除了「設定」頁的黃色格子，其他請不要改。黃色格子＝需要手動填的地方。</td></tr>
+  </table>
+
+  <h2 class="y">分頁顏色對照</h2>
+  <div class="legend">
+    <div class="g"><b>綠色分頁</b>：收款、現場與換貨、裝袋標籤（志工用）</div>
+    <div style="background:#fdf6e0"><b>黃色分頁</b>：對帳（負責人收攤用）</div>
+    <div><b>無色分頁</b>：各班統計、尺寸統計（看報表）</div>
+    <div class="gr"><b>灰色分頁</b>：系統自動計算，不用動</div>
+  </div>
+</section>
+
+</body>
+</html>
